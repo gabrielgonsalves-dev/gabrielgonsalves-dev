@@ -1,7 +1,5 @@
 ## Hi there 👋
 
-Gabriel Henrique Gonsalves Nascimento
-
 <p>
   <a href="https://www.youtube.com/@gabrielnextlevel_br"><img src="https://img.shields.io/badge/YouTube-FF0000?logo=youtube&logoColor=white" alt="YouTube"></a>
   <a href="https://www.linkedin.com/in/gabriel-gonsalves/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white" alt="LinkedIn"></a>
