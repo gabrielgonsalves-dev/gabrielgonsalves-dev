@@ -1,4 +1,34 @@
 ## Hi there 👋
+Gabriel Henrique Gonsalves Nascimento
+Junior Data Engineer
+Databricks · Apache Spark · Azure · Streaming · DataOps · Analytics · AI
+
+LinkedIn Gmail Twitch Discord
+Sobre mim
+Atuo de ponta a ponta na construção e evolução de produtos e plataformas de dados, conectando necessidades de negócio, analytics e tecnologia.
+
+Minha experiência envolve ingestão e processamento batch e streaming, qualidade, governança e disponibilização de dados para tomada de decisão.
+
+Também trabalho com Inteligência Artificial aplicada ao ecossistema de dados, incluindo agentes baseados em modelos GPT, OCR e interpretação de metadados em pipelines.
+
+Minha trajetória combina engenharia, arquitetura, liderança técnica e visão de produto em ambientes corporativos de alta criticidade.
+
+Especialidades
+Data Engineering: Python, SQL, Apache Spark e Databricks
+Cloud & Platforms: Azure e plataformas de dados
+Data Processing: pipelines batch e streaming
+Analytics: Power BI e produtos analíticos
+Engineering Practices: DataOps, CI/CD e Git
+Governança: qualidade, governança e gestão de metadados
+AI Engineering: agentes, RAG, OCR e integração de modelos com pipelines de dados
+Tecnologias
+Python HTML5 CSS3 JavaScript TypeScript React Node.js Git MySQL Figma
+
+GitHub em movimento
+Estatísticas do perfil USERLIMA no GitHub Linguagens mais usadas no perfil USERLIMA
+
+Interesses atuais
+Data Platforms · Streaming · DataOps · AI Engineering · RAG · Governança · Produtos de Dados
 
 <p>
   <a href="https://www.youtube.com/@gabrielnextlevel_br"><img src="https://img.shields.io/badge/YouTube-FF0000?logo=youtube&logoColor=white" alt="YouTube"></a>
