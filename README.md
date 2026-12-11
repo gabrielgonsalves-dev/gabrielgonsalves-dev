@@ -28,4 +28,8 @@ Gosto de aprender na prática, desenvolver projetos e transformar necessidades e
 
 ## Tecnologias
 
-<!-- Acrescente aqui as linguagens, ferramentas e plataformas que você já estudou ou utilizou. -->
+<p>
+  <img src="https://skillicons.dev/icons?i=python,html,css,js,ts,react,nodejs,git,mysql,figma" alt="Python, HTML, CSS, JavaScript, TypeScript, React, Node.js, Git, MySQL e Figma" />
+</p>
+
+![Snake animation](https://raw.githubusercontent.com/123456gabriel/123456gabriel/output/github-contribution-grid-snake.svg)
